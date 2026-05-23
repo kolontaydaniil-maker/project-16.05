@@ -1,0 +1,9 @@
+banana Alisa 35 fruit 10.05 22.05
+beef Anna 50 mear 09.05 25.05
+apple Sasha 20 fruit 11.05 23.05
+milk Petro 20 dairy 08.05 18.05
+bread Maria 15 bakery 12.05 19.05
+fish Oleg 60 meat 07.05 15.05
+cheese Anna 45 dairy 10.05 28.05
+tomato Sofia 25 vegetable 13.05 23.05
+orange Denis 26 fruit 12.05 23.05
